@@ -61,6 +61,8 @@ RIGHT NOW THE LIST IS WORK IN PROGRESS. PULL REQUESTS ARE HIGHLY APPRICHIATED!
 
 - [makemeahanzi dataset](https://github.com/skishore/makemeahanzi) (Free, open-source Chinese character data, based on Unihan and cjklib)
 - [hanyu-shuping-kaoshi](https://github.com/gigacool/hanyu-shuiping-kaoshi) (Word list of all HSK levels)
+- [HSKBase HSK 3.0 & 2.0 Open Vocabulary Datasets & Study Kit](https://github.com/HSKBase/hsk-study-kit) (CC BY 4.0 HSK 3.0 11,000-word and HSK 2.0 5,000-word vocabulary datasets, Anki decks, and open study tools from [HSKBase](https://hskbase.com/)).
+
 
 <!-- https://github.com/sawcordwell/HSK-Vocab
 https://github.com/clem109/hsk-vocabulary -->
